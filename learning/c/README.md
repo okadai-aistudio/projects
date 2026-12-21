@@ -2,6 +2,8 @@
 
 ここは岡大AIStudioメンバーが公開を選んだ**C言語の学習成果物**の索引です。
 
+章ごとの学習内容は[**C言語の公開カリキュラム（15章）**](../curriculum/c/README.md)から確認できます。
+
 | 制作者 | 章・内容 | 状態 |
 | --- | --- | --- |
 | かなた | [C02](kanata/c02/README.md)／[C03](kanata/c03/README.md)／[C04](kanata/c04/README.md) | 21本掲載済み・実行未検証 |
