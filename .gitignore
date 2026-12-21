@@ -1,0 +1,17 @@
+# Compiled programs and generated files
+*.exe
+*.o
+*.obj
+*.out
+*.a
+*.dll
+*.pdb
+*.ilk
+*.gcda
+*.gcno
+.DS_Store
+Thumbs.db
+.vscode/
+.env
+.env.*
+!.env.example
