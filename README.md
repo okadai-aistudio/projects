@@ -4,6 +4,7 @@
 
 - [プロジェクト一覧・募集情報](projects/README.md)
 - [成果物紹介](showcase/README.md)
+- [学習成果物（公開準備・提出手順）](learning/README.md)
 - [制度の理念・基本方針](docs/project-policy.md)
 - [プロジェクト登録テンプレート](templates/project.md)
 - [メンバー募集テンプレート](templates/recruitment.md)
